@@ -1,25 +1,36 @@
-import { Github, Linkedin, Mail } from 'lucide-react'
+import { Link } from 'react-router-dom'
 
 const Footer = () => {
   return (
-    <footer className="border-t border-white/5">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-        <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
-          <div className="flex items-center gap-2">
-            <span className="bg-clip-text text-transparent bg-gradient-to-r from-neon-cyan to-neon-purple font-display font-bold">Shabrov</span>
-            <span className="text-gray-500 text-sm">© 2024</span>
+    <footer className="site-footer">
+      <div className="container">
+        <div className="site-footer__grid">
+          {/* Brand col */}
+          <div className="site-footer__col site-footer__brand-col">
+            <span className="site-footer__brand">SHABROV</span>
+            <span className="site-footer__tagline">Fullstack Developer & Designer</span>
           </div>
-          <div className="flex items-center gap-4">
-            {[
-              { icon: Mail, href: 'mailto:hello@shabrov.dev' },
-              { icon: Github, href: 'https://github.com' },
-              { icon: Linkedin, href: 'https://linkedin.com' },
-            ].map((item, i) => (
-              <a key={i} href={item.href} target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-neon-cyan transition-colors">
-                <item.icon className="w-5 h-5" />
-              </a>
-            ))}
+
+          {/* Links col */}
+          <div className="site-footer__col">
+            <span className="site-footer__heading">Навигация</span>
+            <Link to="/" className="site-footer__link">Главная</Link>
+            <Link to="/services" className="site-footer__link">Услуги</Link>
+            <Link to="/prices" className="site-footer__link">Цены</Link>
+            <Link to="/contact" className="site-footer__link">Контакты</Link>
           </div>
+
+          {/* Social col */}
+          <div className="site-footer__col">
+            <span className="site-footer__heading">Контакты</span>
+            <a href="mailto:hello@shabrov.dev" className="site-footer__link">hello@shabrov.dev</a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" className="site-footer__link">GitHub</a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="site-footer__link">LinkedIn</a>
+          </div>
+        </div>
+
+        <div className="site-footer__fineprint">
+          <div>© 2024 Shabrov Alexey. Все права защищены.</div>
         </div>
       </div>
     </footer>

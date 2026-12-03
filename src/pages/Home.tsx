@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { useEffect, useRef } from 'react'
+import Fullstack2 from '/Fullstack2.png'
 
 const projects = [
   { title: 'АНО ДО "ГениУМ"', tech: 'JS (ES6+) + JSX + CSS3 + React Router DOM v6 — Node.js/Express + PostgreSQL', link: 'https://geniym.ru/', img: '/prevsiteconko.png', overlay: '/development.png' },
@@ -54,7 +55,7 @@ export default function Home() {
       <div className="page-inner" style={{ position: 'relative', zIndex: 1 }}>
         <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '80px', alignItems: 'start', paddingTop: 40 }}>
           {/* Left: text */}
-          <div>
+          <div style={{ marginTop: 10 }}>
             <span className="label label--lg" style={{ marginBottom: 24, display: 'block' }}>Fullstack Developer</span>
             <h1 className="display-1">
               SHABROV<br />
@@ -71,9 +72,9 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Right: stats */}
-          <div>
-            {/* Stats */}
+          {/* Right: photo + stats-grid под фото */}
+          <div style={{ width: '100%' }}>
+            <img src={Fullstack2} alt="Shabrov Alexey" style={{ width: '100%', height: 'auto', borderRadius: 'var(--r-1)', marginBottom: 6, display: 'block', objectFit: 'cover', maxHeight: 480 }} />
             <div className="stats-grid">
               {stats.map((s, i) => (
                 <div key={i} className="stat-card" data-magnetic="card">

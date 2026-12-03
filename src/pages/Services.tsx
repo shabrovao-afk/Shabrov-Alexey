@@ -12,13 +12,13 @@ export default function Services() {
     <section className="page-section">
       <div className="page-inner">
         <span className="label label--lg" style={{ marginBottom: 24, display: 'block' }}>Услуги</span>
-        <h1 className="heading-section">WHAT I<br /><span style={{ color: 'var(--action)' }}>DO BEST</span></h1>
+        <h1 className="heading-section">Ключевые<br /><span style={{ color: 'var(--action)' }}>услуги</span></h1>
         <div className="action-line" />
 
         <div className="hairline-grid hairline-grid-3" style={{ marginTop: 48 }}>
           {services.map(s => (
-            <div key={s.num} className="card" data-magnetic="card" style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
-              <span className="mono" style={{ color: 'var(--action)', fontSize: 11 }}>{s.num}</span>
+            <div key={s.num} className="card" data-magnetic="card" style={{ display: 'flex', flexDirection: 'column', gap: 16, border: '1px solid rgba(255, 194, 77, .35)', boxShadow: 'inset 0 0 12px rgba(255, 194, 77, .08)' }}>
+              <span className="mono" style={{ color: 'var(--action)', fontSize: 13, fontWeight: 500 }}>{s.num}</span>
               <h3 className="title-card">{s.title}</h3>
               <p style={{ fontSize: 14, color: 'var(--text-2)', lineHeight: 1.6 }}>{s.desc}</p>
             </div>

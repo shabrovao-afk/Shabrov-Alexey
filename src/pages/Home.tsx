@@ -1,17 +1,21 @@
 import { Link } from 'react-router-dom'
 import { useEffect, useRef } from 'react'
 import Fullstack2 from '/Fullstack2.png'
+import prevsiteconko from '/prevsiteconko.png'
+import ShabrovOSite from '/ShabrovO-site.png'
+import development from '/development.png'
+import GE_VK1 from '/GE-VK1.png'
 
 const projects = [
-  { title: 'АНО ДО "ГениУМ"', tech: 'JS (ES6+) + JSX + CSS3 + React Router DOM v6 — Node.js/Express + PostgreSQL', link: 'https://geniym.ru/', img: '/prevsiteconko.png', overlay: '/development.png' },
-  { title: 'Сайт политолога, профессора МГУ', tech: 'Vanilla JS/CSS/HTML', link: 'https://shabrovao-afk.github.io/shabrov-site/index.html', img: '/ShabrovO-site.png', overlay: '/development.png' },
-  { title: 'Brand Identity', tech: 'Design + Code' },
+  { title: 'АНО ДО "ГениУМ"', tech: 'JS (ES6+) + JSX + CSS3 + React Router DOM v6 — Node.js/Express + PostgreSQL', link: 'https://geniym.ru/', img: prevsiteconko, overlay: development },
+  { title: 'Сайт политолога, профессора МГУ', tech: 'Vanilla JS/CSS/HTML', link: 'https://shabrovao-afk.github.io/shabrov-site/index.html', img: ShabrovOSite, overlay: development },
+  { title: 'Страница VK школы английского GET-Language', tech: 'Design + Build', img: GE_VK1 },
 ]
 
 const stats = [
   { num: '07', label: 'лет опыта' },
   { num: '50+', label: 'проектов' },
-  { num: '340%', label: 'рост трафика' },
+  { num: '100%', label: 'рост трафика' },
   { num: '30+', label: 'клиентов' },
 ]
 
